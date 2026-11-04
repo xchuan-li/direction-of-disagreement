@@ -1,0 +1,19 @@
+{
+  "name": "A2w7 §12 vagueness-as-information, exploration v1",
+  "written_before_alex_run": "2026-10-15",
+  "grid": "K {5,8} x sigma {0,.05,.1,.2,.35,.5,.75,1.0} x vtype {inter,intra} x speaker-in-text {0,1} x n_sent {4000,20000} x seed {0..4} = 640 runs",
+  "model": "2-layer transformer, d=64, 4 heads; AdamW lr 3e-3; 3000 steps x batch 256",
+  "primary_readout": "last-layer state at 'is' (averaged over the 50 speakers when speakers are in the text)",
+  "secondary_readouts": ["model's own p(term|object) at 'is' (lmout)", "untrained model", "text ideal p(term|object)", "text ideal p(speaker,term|object)"],
+  "primary_metric": "between-category RSA: Spearman between Euclidean representation distance and true scale distance, over object pairs in different categories; p from moving whole categories to other slots (K=5 all 120 orders, K=8 1000 random orders)",
+  "self_test": "true positions -> 1.000; crisp one-hot categories -> 0.000; Gaussian noise -> ~0 (K=5 and K=8)",
+  "predictions": {
+    "P1": "sigma=0 (everyone shares sharp boundaries): LM between-category RSA at null level; at most 1 of 5 seeds p<.05, in every K / vtype / speaker / data cell",
+    "P2": "sigma>0: recovery rises with sigma from 0; the LM tracks the text ideal",
+    "P3": "speakers not in the text: inter and intra give the same recovery (same marginal p(term|object))",
+    "P4": "speakers in the text: inter vs intra may differ; direction not predicted (one smoke seed showed intra > inter)",
+    "P5": "less data (4000 sentences) gives lower recovery, and any decline at large sigma is stronger with less data",
+    "floor": "untrained model near 0"
+  },
+  "not_a_test_of": "humans; hedges, comparatives and context-dependent thresholds are absent by design"
+}

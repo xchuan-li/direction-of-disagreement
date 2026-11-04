@@ -1,0 +1,166 @@
+{
+ "toy_means_K5": {
+  "0.0": 0.06599228764747152,
+  "0.1": 0.053381657342411605,
+  "0.35": 0.7434737667339408,
+  "0.75": 0.8839362124864664
+ },
+ "toy_means_K8": {
+  "0.0": 0.025210919890579848,
+  "0.1": 0.07698184519993842,
+  "0.35": 0.6969960719213129,
+  "0.75": 0.8693949179177632
+ },
+ "wcs_medians": {
+  "lm_R": 0.32134630925850227,
+  "lm_N": 0.11712246144488622,
+  "lm_M": 0.006982008807626894,
+  "lm_pre0": -0.002791853137906185,
+  "lm_rand0": -0.0012382796296678375,
+  "lm_Rpost": 0.37472897681597583,
+  "lm_RminusN": 0.18842780948004167
+ },
+ "n_wcs_langs": 92,
+ "checks": [
+  {
+   "criterion": "V0 toy excess median (sigma 0.35, 0.75)",
+   "value": 0.002426271719942086,
+   "passed": true,
+   "note": "<= 0.01"
+  },
+  {
+   "criterion": "V1 random init, toy K=5",
+   "value": "0/10",
+   "passed": true,
+   "note": "<= 2/10"
+  },
+  {
+   "criterion": "V2 pretrained, not fine-tuned, toy K=5",
+   "value": "0/10",
+   "passed": true,
+   "note": "<= 2/10"
+  },
+  {
+   "criterion": "P1 sigma=0, K=5",
+   "value": "1/10",
+   "passed": true,
+   "note": "<= 2/10"
+  },
+  {
+   "criterion": "P2 sigma=0.35, K=5",
+   "value": "10/10",
+   "passed": true,
+   "note": ">= 8/10"
+  },
+  {
+   "criterion": "P2 sigma=0.75, K=5",
+   "value": "10/10",
+   "passed": true,
+   "note": ">= 8/10"
+  },
+  {
+   "criterion": "P3 monotone, K=5",
+   "value": {
+    "0.0": 0.066,
+    "0.1": 0.0534,
+    "0.35": 0.7435,
+    "0.75": 0.8839
+   },
+   "passed": true,
+   "note": "sigma0 < 0.35 < 0.75"
+  },
+  {
+   "criterion": "V1 random init, toy K=8",
+   "value": "0/10",
+   "passed": true,
+   "note": "<= 2/10"
+  },
+  {
+   "criterion": "V2 pretrained, not fine-tuned, toy K=8",
+   "value": "0/10",
+   "passed": true,
+   "note": "<= 2/10"
+  },
+  {
+   "criterion": "P1 sigma=0, K=8",
+   "value": "0/10",
+   "passed": true,
+   "note": "<= 2/10"
+  },
+  {
+   "criterion": "P2 sigma=0.35, K=8",
+   "value": "10/10",
+   "passed": true,
+   "note": ">= 8/10"
+  },
+  {
+   "criterion": "P2 sigma=0.75, K=8",
+   "value": "10/10",
+   "passed": true,
+   "note": ">= 8/10"
+  },
+  {
+   "criterion": "P3 monotone, K=8",
+   "value": {
+    "0.0": 0.0252,
+    "0.1": 0.077,
+    "0.35": 0.697,
+    "0.75": 0.8694
+   },
+   "passed": true,
+   "note": "sigma0 < 0.35 < 0.75"
+  },
+  {
+   "criterion": "V0 WCS R excess median",
+   "value": 0.013943168597691624,
+   "passed": true,
+   "note": "<= 0.04"
+  },
+  {
+   "criterion": "V1 random init, WCS",
+   "value": "4/92",
+   "passed": true,
+   "note": "<= 15% of languages"
+  },
+  {
+   "criterion": "V2 pretrained, not fine-tuned, WCS",
+   "value": "5/92",
+   "passed": true,
+   "note": "<= 15% of languages"
+  },
+  {
+   "criterion": "V3 M corpus, WCS",
+   "value": "6/92",
+   "passed": true,
+   "note": "<= 15% of languages"
+  },
+  {
+   "criterion": "W1 R significant",
+   "value": "87/92",
+   "passed": true,
+   "note": ">= 2/3 of languages"
+  },
+  {
+   "criterion": "W2 R-N median",
+   "value": 0.18842780948004167,
+   "passed": true,
+   "note": "> 0"
+  },
+  {
+   "criterion": "W2 R-N positive",
+   "value": "91/92",
+   "passed": true,
+   "note": ">= 75% of languages"
+  },
+  {
+   "criterion": "W2 R-N Wilcoxon one-sided",
+   "value": 4.497126572615302e-17,
+   "passed": true,
+   "note": "< .01"
+  }
+ ],
+ "validity_passed": true,
+ "main_passed": true,
+ "confirmed": true,
+ "trial": false
+}

@@ -1,0 +1,21 @@
+{
+  "experiment": "B18 E08 held-out objects (B18d4)",
+  "approved_by_XC": "2026-10-16: 'B18d4: the three items as recommended: hold out 20 objects, 4 per segment, evenly spaced; freeze and run directly; the effect of disagreement is reported only, not gated. Freeze and run E08, and start the independent replication E09 at the same time.'",
+  "frozen_at": "2026-10-16 12:16:09",
+  "design": {"language": "E02, K=5, global pairing, 20000 sentences, fraction rho comparatives", "held_out": [2, 7, 12, 17, 22, 27, 32, 37, 42, 47, 52, 57, 62, 67, 72, 77, 82, 87, 92, 97],
+             "sigma": [0.0, 0.5], "rho": [0.0, 0.05, 0.2], "seeds": [20, 21, 22, 23, 24, 25, 26, 27, 28, 29],
+             "training": "2-layer transformer d=64 4 heads; AdamW lr 3e-3 constant, weight decay 0; batch 256; 3000 steps",
+             "readouts": "S_adj = Spearman(expected term index after '<h> is', x_h) over the 20 held-out objects; A = argmax term == true category; S_cmp = Spearman(expected position of the object named after '<h> more', x_h); one-sided permutation p, 10000 permutations of x_h"},
+  "criteria": {"n_seeds": 10,
+               "cmp_min": 0.5, "cmp_min_sig": 8,
+               "floor_max_sig": 2,
+               "adj_min": 0.3, "adj_min_sig": 8,
+               "interpretation_fixed_at_freeze": "the untrained model depends only on the seed, so its floor is counted once over the 10 seeds (taken from the sigma=0, rho=0 cell); the rho=0 floor is checked at each sigma; the positive control must hold at both sigma; the main criterion is judged separately at each sigma at rho=0.2; rho=0.05 and the paired sigma difference are reported, not gated"},
+  "readings": {"both sigma": "Merging holds; does not depend on boundary disagreement", "only 0.5": "Merging holds; requires boundary disagreement", "neither, valid": "Behaviorally stored separately", "invalid": "Measurement invalid, claim not judged"},
+  "if_fail": "record as is; do not change criteria and rerun",
+  "code_sha256": {
+  "vague_c.py": "3aa649b562e577cc30ab42659bbe619e3593160113e162945c303d1779ae19cb",
+  "heldout.py": "71df9652ae497337efd661148db8f3d12912749e514c283d3ec7b0695c8d9625",
+  "judge.py": "1773fdc1ea76a94106a43eeae970efe3a720112a09e49e719192d6d12e592c22"
+}
+}

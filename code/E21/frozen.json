@@ -1,0 +1,34 @@
+{
+ "source": "B18d9 §4 (XC approved 2026-10-17 07:39:35: E16 confirmation with the authors' coded categories, OSF originals)",
+ "claim": "Real naming disagreement in English probability words and quantity words carries scale order (text ideal and trained learner)",
+ "data": {
+  "prob2022": {"file": "khf3n_exp1_codedResults.csv", "sha256": "7b03b371e278bf579d409350543678c2c9e9f3cb4286b370bd9c732eaa8d1610"},
+  "est2022": {"file": "khf3n_exp2_cleanedResults.csv", "sha256": "63bf0c1a98e340e7872aa685b407b503107a2153b59004b499be04ab78479deb"},
+  "quant2021": {"file": "hsytk_exp1a.csv", "sha256": "0f5dcfc773bfaaa1f46dada35882413b8a1e49c7c67e0338c2edb9ed242cb738"}
+ },
+ "prob_cutoff": 50,
+ "prob_extra": ["certain", "impossible"],
+ "quant_words": ["a few", "about half", "all", "almost all", "a lot", "few", "less than half", "half", "hardly any",
+                 "many", "more than half", "most", "none", "several", "some", "majority", "very few"],
+ "quant_excluded_subjects": [56, 173, 15, 236],
+ "quant_bin": 10,
+ "seeds": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+ "steps": 3000,
+ "nperm": 1000,
+ "n_draws_ideal": 20,
+ "n_speaker_perm": 1000,
+ "ideal_seed": 21000,
+ "lm_seed_base": 210000,
+ "perm_seed_base": 215000,
+ "est_seed": 219000,
+ "est_window": 5,
+ "n_est_draws": 20,
+ "criteria": {
+  "alpha": 0.05,
+  "T1_p_max": 0.05,
+  "T2_p_max": 0.01,
+  "L1_sig_min": 0.8,
+  "L2_pos_min": 0.8,
+  "V_sig_max": 0.2
+ }
+}

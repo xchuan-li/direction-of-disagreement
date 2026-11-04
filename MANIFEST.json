@@ -1,0 +1,23 @@
+{
+ "E01": "artificial language, learner and between-category RSA (reference implementation; Sec. 4)",
+ "E03": "listener's cost C(sigma) and failure rate (Sec. 3.2)",
+ "E06": "confirmatory run of Experiment 1: Table 1, Figure 2 (reference)",
+ "E07": "independent reimplementation of E06 from the written specification",
+ "E08": "held-out comparatives, frozen criteria (Appendix C; reference)",
+ "E09": "independent reimplementation of E08",
+ "E10": "World Color Survey text-ideal analysis, specified before download (Sec. 5)",
+ "E11": "World Color Survey learners on R, N, M, R', N': Table 2, Figure 3 (reference)",
+ "E12": "independent reimplementation of E11",
+ "E13": "pooled cross-language reference (descriptive)",
+ "E17": "numerical check of Proposition 1 (Appendix A)",
+ "E18": "independent rederivation and simulation of Proposition 1",
+ "E19": "other learners trained from scratch (Experiment 4; reference)",
+ "E20": "Pythia-160M fine-tuned with new tokens (Experiment 4; reference)",
+ "E21": "probability and quantity words (Experiment 3; reference); data downloaded from OSF, not redistributed",
+ "E22": "independent reimplementation of E19, E20, E21, E24 and E27",
+ "E24": "spectral seriation of the co-naming table (Sec. 4)",
+ "E27": "Pythia-160M with real English size words in natural frames (Experiment 5; reference)",
+ "E30": "concentration-preserving misdirected control on the text ideal (Sec. 5)",
+ "E31": "numerical check of Proposition 1 with perceptual noise (Sec. 3.2, Appendix A)",
+ "figs": "figures"
+}

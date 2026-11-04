@@ -1,0 +1,29 @@
+{
+  "experiment": "B18 E06 confirmation rerun (B18d3)",
+  "approved_by_XC": "2026-10-16: 'B18d3: criterion thresholds and the 10 seeds as drafted; freeze and run E06, and start the independent replication E07 at the same time.'",
+  "frozen_at": "2026-10-16 11:12:08",
+  "claims": {"K1": "C1: zero disagreement -> order not recoverable; more disagreement -> better recovery",
+             "K2": "C3: with comparatives, adjective and comparative share one magnitude direction in the object representation; disagreement aligns the adjective with it",
+             "K3": "C2: analytic, recomputed independently by E07 only"},
+  "seeds": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+  "K1": {"K": [5, 8], "sigma": [0.0, 0.1, 0.35, 0.75], "n_seeds": 10,
+         "setting": "inter-speaker vagueness, speakers not in text, 20000 sentences, 3000 steps; LM 'is' state; between-category RSA; whole-category permutation p (as E01)",
+         "sigma0_max_sig": 1, "high_sigmas": [0.35, 0.75], "high_min_sig": 9,
+         "monotone": "seed means strictly increasing over sigma 0 < 0.1 < 0.35 < 0.75, for each K",
+         "pass_rule": "all checks for both K"},
+  "K2": {"language": "E02, K=5, global pairing, 3000 steps", "sigma": [0.0, 0.5], "rho": [0.05, 0.2], "n_seeds": 10,
+         "readout": "layer 0 (object position) one-dimensional interchange, as E05b",
+         "cos_min": 0.7, "cross_min": 0.3, "random_max": 0.05, "full_min": 0.95,
+         "delta_adj_min": 0.1, "delta_cos_min": 0.15, "delta_min_pos": 8,
+         "interpretation_fixed_at_freeze": "random_max applies to both adjective and comparative transfer means of random directions; full_min to both; the two paired-difference criteria are checked separately at rho 0.05 and rho 0.2; NaN transfers (no informative pair) are skipped by nanmean",
+         "pass_rule": "all checks"},
+  "execution": "K1 on cluster (one a40, 8 processes, vague.py uses CUDA as in E01). K2 on the local Mac CPU, 8 processes: e05b runs on CPU only and cluster has only GPU nodes; E05b exploration also ran locally.",
+  "if_fail": "record as is; do not change criteria and rerun; the exploration result is downgraded and the paper drops that claim",
+  "code_sha256": {
+  "vague.py": "afa87146e24d9632d3b3782987ad84f186287799a1ffa591ba63a1b22c50ea13",
+  "vague_c.py": "3aa649b562e577cc30ab42659bbe619e3593160113e162945c303d1779ae19cb",
+  "e06_k2.py": "af45887fb7a2b15ccfd5b00f0016299a98a514e276e0e2fb752b9fb42a571149",
+  "judge.py": "dd33b33b8f03eebe7f4666f211887e993197a297eac1e43916bc87393f7689b7",
+  "submit_k1.sh": "9541ba9c0bbb0b7f9978549f7ad4ec63b85184b46c7396dd547ba43b73907508"
+}
+}

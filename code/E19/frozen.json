@@ -1,0 +1,17 @@
+{
+ "source": "B18d9 §2 (XC approved 2026-10-17 07:39:35)",
+ "archs": ["tf4-128", "tf6-256", "lstm2-256"],
+ "toy": {"K": [5, 8], "sigma": [0.0, 0.1, 0.35, 0.75], "seeds": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]},
+ "wcs": {"languages": "all 92 of code/E11/frozen.json", "corpora": ["R", "N", "M"], "seeds": [10, 11]},
+ "criteria": {
+  "P1_sigma0_sig_max_frac": 0.2,
+  "P2_sigma_high_sig_min_frac": 0.8,
+  "P3_monotone": "mean(sigma0) < mean(sigma0.35) < mean(sigma0.75) for each K",
+  "W1_R_sig_min_frac": 0.6667,
+  "W2_RminusN": {"median_gt": 0, "pos_min_frac": 0.75, "wilcoxon_one_sided_max": 0.01},
+  "V_toy_untrained_sig_max_frac": 0.2,
+  "V_wcs_untrained_sig_max_frac": 0.10,
+  "V_wcs_M_sig_max_frac": 0.10
+ },
+ "note": "Counts are stated as fractions so the judge can be dry-run on the E14 exploration (3 seeds, 20 languages); for E19 they equal <=2/10, >=8/10 seeds."
+}

@@ -1,0 +1,130 @@
+{
+ "prob2022": {
+  "info": {
+   "rows_all": 5605,
+   "rows_kept": 2401,
+   "vocab": [
+    "almost certain",
+    "certain",
+    "decent chance",
+    "equal chance",
+    "even chance",
+    "extremely likely",
+    "good chance",
+    "great chance",
+    "high chance",
+    "high probability",
+    "highly likely",
+    "impossible",
+    "likely",
+    "low chance",
+    "more than likely",
+    "most likely",
+    "not likely",
+    "not very likely",
+    "possible",
+    "probable",
+    "small chance",
+    "unlikely",
+    "very good chance",
+    "very high chance",
+    "very likely",
+    "very unlikely"
+   ],
+   "n_vocab": 26,
+   "speakers": 219,
+   "stimuli": 101,
+   "K": 17
+  },
+  "K": 17,
+  "R": 0.7256640724080233,
+  "p_R": 0.000999000999000999,
+  "N_mean": 0.21418452557026085,
+  "N_min": 0.18208754359838558,
+  "N_max": 0.25267063903587716,
+  "RmN": 0.5114795468377624,
+  "M": 0.0,
+  "p_M": 1.0,
+  "T2_stat": 0.5114795468377624,
+  "T2_p": 0.000999000999000999,
+  "T2_null_mean": -0.0017188148648726292,
+  "T2_null_q99": 0.10924849165617426,
+  "inconsistency": 0.7184506455643482,
+  "T1": true,
+  "T2": true,
+  "estimation_reference": {
+   "R": {
+    "mean": 0.678629210829381,
+    "min": 0.6605228155058978,
+    "max": 0.7050288134228491
+   },
+   "N": {
+    "mean": 0.3809603062142001,
+    "min": 0.3603621831483691,
+    "max": 0.4018377345838221
+   },
+   "RmN": {
+    "mean": 0.2976689046151807,
+    "min": 0.26877124926313073,
+    "max": 0.3203126318092134
+   },
+   "inconsistency": {
+    "mean": 0.5490837151187007,
+    "min": 0.5360266555601833,
+    "max": 0.5610162432319866
+   }
+  }
+ },
+ "quant2021": {
+  "info": {
+   "rows_all": 5960,
+   "subjects_all": 596,
+   "excluded_listed": [
+    "15",
+    "173",
+    "236",
+    "56"
+   ],
+   "dropped_by_clean": 36,
+   "rows_kept": 4829,
+   "quantifiers": [
+    "a few",
+    "a lot",
+    "about half",
+    "all",
+    "almost all",
+    "few",
+    "half",
+    "hardly any",
+    "less than half",
+    "majority",
+    "many",
+    "more than half",
+    "most",
+    "none",
+    "several",
+    "some",
+    "very few"
+   ],
+   "speakers": 556,
+   "stimuli": 44,
+   "K": 6
+  },
+  "K": 6,
+  "R": 0.8650970089201524,
+  "p_R": 0.001388888888888889,
+  "N_mean": 0.2359424293418863,
+  "N_min": 0.1817487497094546,
+  "N_max": 0.27741794931467967,
+  "RmN": 0.629154579578266,
+  "M": 0.0,
+  "p_M": 1.0,
+  "T2_stat": 0.6291545795782663,
+  "T2_p": 0.000999000999000999,
+  "T2_null_mean": 0.0012911953705508664,
+  "T2_null_q99": 0.08300006965604291,
+  "inconsistency": 0.5545661627666183,
+  "T1": true,
+  "T2": true
+ }
+}

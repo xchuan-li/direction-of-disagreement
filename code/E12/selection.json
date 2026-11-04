@@ -1,0 +1,738 @@
+[
+ {
+  "lnum": 1,
+  "name": "Abidji",
+  "n_speakers": 25,
+  "K": 7,
+  "n_chips": 330,
+  "n_tied_chips": 23
+ },
+ {
+  "lnum": 2,
+  "name": "Agarabi",
+  "n_speakers": 24,
+  "K": 8,
+  "n_chips": 330,
+  "n_tied_chips": 18
+ },
+ {
+  "lnum": 3,
+  "name": "Casiguran Agta",
+  "n_speakers": 25,
+  "K": 11,
+  "n_chips": 330,
+  "n_tied_chips": 22
+ },
+ {
+  "lnum": 4,
+  "name": "Aguacateco",
+  "n_speakers": 35,
+  "K": 9,
+  "n_chips": 330,
+  "n_tied_chips": 13
+ },
+ {
+  "lnum": 6,
+  "name": "Ampeeli",
+  "n_speakers": 27,
+  "K": 7,
+  "n_chips": 330,
+  "n_tied_chips": 21
+ },
+ {
+  "lnum": 7,
+  "name": "Amuzgo",
+  "n_speakers": 25,
+  "K": 12,
+  "n_chips": 330,
+  "n_tied_chips": 11
+ },
+ {
+  "lnum": 8,
+  "name": "Angaatiha",
+  "n_speakers": 25,
+  "K": 7,
+  "n_chips": 330,
+  "n_tied_chips": 18
+ },
+ {
+  "lnum": 9,
+  "name": "Apinaye",
+  "n_speakers": 30,
+  "K": 6,
+  "n_chips": 330,
+  "n_tied_chips": 4
+ },
+ {
+  "lnum": 10,
+  "name": "Arabela",
+  "n_speakers": 25,
+  "K": 7,
+  "n_chips": 330,
+  "n_tied_chips": 14
+ },
+ {
+  "lnum": 11,
+  "name": "Bahinemo",
+  "n_speakers": 25,
+  "K": 7,
+  "n_chips": 330,
+  "n_tied_chips": 9
+ },
+ {
+  "lnum": 12,
+  "name": "Bauzi",
+  "n_speakers": 25,
+  "K": 5,
+  "n_chips": 330,
+  "n_tied_chips": 4
+ },
+ {
+  "lnum": 13,
+  "name": "Berik",
+  "n_speakers": 25,
+  "K": 6,
+  "n_chips": 330,
+  "n_tied_chips": 7
+ },
+ {
+  "lnum": 15,
+  "name": "Bhili",
+  "n_speakers": 25,
+  "K": 8,
+  "n_chips": 330,
+  "n_tied_chips": 8
+ },
+ {
+  "lnum": 16,
+  "name": "Buglere",
+  "n_speakers": 25,
+  "K": 6,
+  "n_chips": 330,
+  "n_tied_chips": 5
+ },
+ {
+  "lnum": 17,
+  "name": "Cakchiquel",
+  "n_speakers": 30,
+  "K": 17,
+  "n_chips": 330,
+  "n_tied_chips": 5
+ },
+ {
+  "lnum": 18,
+  "name": "Ucayali Campa",
+  "n_speakers": 25,
+  "K": 7,
+  "n_chips": 330,
+  "n_tied_chips": 16
+ },
+ {
+  "lnum": 19,
+  "name": "Camsa",
+  "n_speakers": 25,
+  "K": 12,
+  "n_chips": 330,
+  "n_tied_chips": 8
+ },
+ {
+  "lnum": 21,
+  "name": "Cavine{\\x96}a",
+  "n_speakers": 25,
+  "K": 6,
+  "n_chips": 330,
+  "n_tied_chips": 5
+ },
+ {
+  "lnum": 22,
+  "name": "Cayapa",
+  "n_speakers": 25,
+  "K": 7,
+  "n_chips": 330,
+  "n_tied_chips": 12
+ },
+ {
+  "lnum": 24,
+  "name": "Chavacano",
+  "n_speakers": 25,
+  "K": 11,
+  "n_chips": 330,
+  "n_tied_chips": 1
+ },
+ {
+  "lnum": 25,
+  "name": "Chayahuita",
+  "n_speakers": 25,
+  "K": 7,
+  "n_chips": 330,
+  "n_tied_chips": 2
+ },
+ {
+  "lnum": 26,
+  "name": "Chinanteco",
+  "n_speakers": 25,
+  "K": 8,
+  "n_chips": 330,
+  "n_tied_chips": 7
+ },
+ {
+  "lnum": 27,
+  "name": "Chiquitano",
+  "n_speakers": 25,
+  "K": 13,
+  "n_chips": 330,
+  "n_tied_chips": 12
+ },
+ {
+  "lnum": 28,
+  "name": "Chumburu",
+  "n_speakers": 25,
+  "K": 9,
+  "n_chips": 330,
+  "n_tied_chips": 12
+ },
+ {
+  "lnum": 29,
+  "name": "Cof{\\x87}n",
+  "n_speakers": 25,
+  "K": 6,
+  "n_chips": 330,
+  "n_tied_chips": 7
+ },
+ {
+  "lnum": 30,
+  "name": "Colorado",
+  "n_speakers": 25,
+  "K": 6,
+  "n_chips": 330,
+  "n_tied_chips": 11
+ },
+ {
+  "lnum": 31,
+  "name": "Eastern Cree",
+  "n_speakers": 25,
+  "K": 7,
+  "n_chips": 265,
+  "n_tied_chips": 23
+ },
+ {
+  "lnum": 33,
+  "name": "Didinga",
+  "n_speakers": 25,
+  "K": 7,
+  "n_chips": 330,
+  "n_tied_chips": 2
+ },
+ {
+  "lnum": 34,
+  "name": "Djuka",
+  "n_speakers": 25,
+  "K": 8,
+  "n_chips": 330,
+  "n_tied_chips": 22
+ },
+ {
+  "lnum": 35,
+  "name": "Dyimini",
+  "n_speakers": 25,
+  "K": 9,
+  "n_chips": 330,
+  "n_tied_chips": 8
+ },
+ {
+  "lnum": 37,
+  "name": "Ese Ejja",
+  "n_speakers": 25,
+  "K": 7,
+  "n_chips": 330,
+  "n_tied_chips": 10
+ },
+ {
+  "lnum": 38,
+  "name": "Carib",
+  "n_speakers": 28,
+  "K": 10,
+  "n_chips": 330,
+  "n_tied_chips": 3
+ },
+ {
+  "lnum": 39,
+  "name": "Guahibo",
+  "n_speakers": 25,
+  "K": 10,
+  "n_chips": 330,
+  "n_tied_chips": 15
+ },
+ {
+  "lnum": 40,
+  "name": "Guambiano",
+  "n_speakers": 27,
+  "K": 7,
+  "n_chips": 330,
+  "n_tied_chips": 4
+ },
+ {
+  "lnum": 41,
+  "name": "Guarijio",
+  "n_speakers": 25,
+  "K": 6,
+  "n_chips": 330,
+  "n_tied_chips": 7
+ },
+ {
+  "lnum": 42,
+  "name": "Ng{\\x8A}bere",
+  "n_speakers": 25,
+  "K": 7,
+  "n_chips": 330,
+  "n_tied_chips": 12
+ },
+ {
+  "lnum": 43,
+  "name": "Gunu",
+  "n_speakers": 25,
+  "K": 6,
+  "n_chips": 330,
+  "n_tied_chips": 25
+ },
+ {
+  "lnum": 44,
+  "name": "Halbi",
+  "n_speakers": 25,
+  "K": 8,
+  "n_chips": 330,
+  "n_tied_chips": 39
+ },
+ {
+  "lnum": 45,
+  "name": "Huasteco",
+  "n_speakers": 25,
+  "K": 7,
+  "n_chips": 330,
+  "n_tied_chips": 3
+ },
+ {
+  "lnum": 46,
+  "name": "Huave",
+  "n_speakers": 25,
+  "K": 11,
+  "n_chips": 330,
+  "n_tied_chips": 9
+ },
+ {
+  "lnum": 47,
+  "name": "Iduna",
+  "n_speakers": 25,
+  "K": 6,
+  "n_chips": 330,
+  "n_tied_chips": 6
+ },
+ {
+  "lnum": 48,
+  "name": "Ifugao",
+  "n_speakers": 25,
+  "K": 8,
+  "n_chips": 330,
+  "n_tied_chips": 24
+ },
+ {
+  "lnum": 49,
+  "name": "Sepik Iwam",
+  "n_speakers": 25,
+  "K": 7,
+  "n_chips": 330,
+  "n_tied_chips": 8
+ },
+ {
+  "lnum": 51,
+  "name": "Kalam",
+  "n_speakers": 25,
+  "K": 7,
+  "n_chips": 330,
+  "n_tied_chips": 10
+ },
+ {
+  "lnum": 52,
+  "name": "Kamano-Kafe",
+  "n_speakers": 25,
+  "K": 8,
+  "n_chips": 330,
+  "n_tied_chips": 9
+ },
+ {
+  "lnum": 53,
+  "name": "Karaja",
+  "n_speakers": 19,
+  "K": 6,
+  "n_chips": 330,
+  "n_tied_chips": 4
+ },
+ {
+  "lnum": 54,
+  "name": "Kemtuik",
+  "n_speakers": 25,
+  "K": 7,
+  "n_chips": 330,
+  "n_tied_chips": 12
+ },
+ {
+  "lnum": 55,
+  "name": "Kokoni",
+  "n_speakers": 25,
+  "K": 9,
+  "n_chips": 330,
+  "n_tied_chips": 9
+ },
+ {
+  "lnum": 56,
+  "name": "Konkomba",
+  "n_speakers": 25,
+  "K": 5,
+  "n_chips": 330,
+  "n_tied_chips": 10
+ },
+ {
+  "lnum": 57,
+  "name": "Kriol",
+  "n_speakers": 25,
+  "K": 11,
+  "n_chips": 330,
+  "n_tied_chips": 6
+ },
+ {
+  "lnum": 58,
+  "name": "Kuku-Yalanji",
+  "n_speakers": 20,
+  "K": 6,
+  "n_chips": 330,
+  "n_tied_chips": 28
+ },
+ {
+  "lnum": 59,
+  "name": "Long-haired Kuna",
+  "n_speakers": 25,
+  "K": 11,
+  "n_chips": 330,
+  "n_tied_chips": 9
+ },
+ {
+  "lnum": 61,
+  "name": "Lele",
+  "n_speakers": 15,
+  "K": 5,
+  "n_chips": 330,
+  "n_tied_chips": 19
+ },
+ {
+  "lnum": 62,
+  "name": "Mampruli",
+  "n_speakers": 24,
+  "K": 8,
+  "n_chips": 330,
+  "n_tied_chips": 16
+ },
+ {
+  "lnum": 63,
+  "name": "Maring",
+  "n_speakers": 25,
+  "K": 7,
+  "n_chips": 330,
+  "n_tied_chips": 19
+ },
+ {
+  "lnum": 64,
+  "name": "Martu Wangka",
+  "n_speakers": 25,
+  "K": 6,
+  "n_chips": 330,
+  "n_tied_chips": 6
+ },
+ {
+  "lnum": 65,
+  "name": "Mawchi",
+  "n_speakers": 25,
+  "K": 7,
+  "n_chips": 330,
+  "n_tied_chips": 7
+ },
+ {
+  "lnum": 67,
+  "name": "Mazahua",
+  "n_speakers": 25,
+  "K": 14,
+  "n_chips": 330,
+  "n_tied_chips": 24
+ },
+ {
+  "lnum": 68,
+  "name": "Mazateco",
+  "n_speakers": 25,
+  "K": 10,
+  "n_chips": 330,
+  "n_tied_chips": 11
+ },
+ {
+  "lnum": 69,
+  "name": "Menye",
+  "n_speakers": 25,
+  "K": 8,
+  "n_chips": 330,
+  "n_tied_chips": 8
+ },
+ {
+  "lnum": 70,
+  "name": "Micmac",
+  "n_speakers": 25,
+  "K": 13,
+  "n_chips": 330,
+  "n_tied_chips": 15
+ },
+ {
+  "lnum": 71,
+  "name": "Mikasuki",
+  "n_speakers": 25,
+  "K": 8,
+  "n_chips": 330,
+  "n_tied_chips": 5
+ },
+ {
+  "lnum": 72,
+  "name": "Mixteco",
+  "n_speakers": 25,
+  "K": 10,
+  "n_chips": 330,
+  "n_tied_chips": 5
+ },
+ {
+  "lnum": 73,
+  "name": "Mundu",
+  "n_speakers": 18,
+  "K": 5,
+  "n_chips": 330,
+  "n_tied_chips": 27
+ },
+ {
+  "lnum": 75,
+  "name": "Murle",
+  "n_speakers": 25,
+  "K": 7,
+  "n_chips": 330,
+  "n_tied_chips": 8
+ },
+ {
+  "lnum": 76,
+  "name": "Murinbata",
+  "n_speakers": 25,
+  "K": 8,
+  "n_chips": 330,
+  "n_tied_chips": 26
+ },
+ {
+  "lnum": 79,
+  "name": "Ocaina",
+  "n_speakers": 25,
+  "K": 6,
+  "n_chips": 330,
+  "n_tied_chips": 3
+ },
+ {
+  "lnum": 80,
+  "name": "Papago",
+  "n_speakers": 25,
+  "K": 9,
+  "n_chips": 330,
+  "n_tied_chips": 3
+ },
+ {
+  "lnum": 81,
+  "name": "Patep",
+  "n_speakers": 24,
+  "K": 6,
+  "n_chips": 330,
+  "n_tied_chips": 11
+ },
+ {
+  "lnum": 82,
+  "name": "Paya",
+  "n_speakers": 20,
+  "K": 5,
+  "n_chips": 330,
+  "n_tied_chips": 5
+ },
+ {
+  "lnum": 84,
+  "name": "Saramaccan",
+  "n_speakers": 25,
+  "K": 11,
+  "n_chips": 330,
+  "n_tied_chips": 12
+ },
+ {
+  "lnum": 85,
+  "name": "Seri",
+  "n_speakers": 25,
+  "K": 7,
+  "n_chips": 330,
+  "n_tied_chips": 3
+ },
+ {
+  "lnum": 86,
+  "name": "Shipibo",
+  "n_speakers": 25,
+  "K": 14,
+  "n_chips": 330,
+  "n_tied_chips": 6
+ },
+ {
+  "lnum": 87,
+  "name": "Sirion{\\x97}",
+  "n_speakers": 25,
+  "K": 5,
+  "n_chips": 330,
+  "n_tied_chips": 12
+ },
+ {
+  "lnum": 88,
+  "name": "Slave",
+  "n_speakers": 24,
+  "K": 8,
+  "n_chips": 330,
+  "n_tied_chips": 3
+ },
+ {
+  "lnum": 89,
+  "name": "Sursurunga",
+  "n_speakers": 26,
+  "K": 6,
+  "n_chips": 330,
+  "n_tied_chips": 9
+ },
+ {
+  "lnum": 90,
+  "name": "Tabla",
+  "n_speakers": 25,
+  "K": 7,
+  "n_chips": 330,
+  "n_tied_chips": 4
+ },
+ {
+  "lnum": 94,
+  "name": "Tboli",
+  "n_speakers": 25,
+  "K": 7,
+  "n_chips": 330,
+  "n_tied_chips": 7
+ },
+ {
+  "lnum": 95,
+  "name": "Teribe",
+  "n_speakers": 26,
+  "K": 8,
+  "n_chips": 330,
+  "n_tied_chips": 8
+ },
+ {
+  "lnum": 96,
+  "name": "Ticuna",
+  "n_speakers": 25,
+  "K": 6,
+  "n_chips": 330,
+  "n_tied_chips": 8
+ },
+ {
+  "lnum": 97,
+  "name": "Tifal",
+  "n_speakers": 25,
+  "K": 7,
+  "n_chips": 330,
+  "n_tied_chips": 10
+ },
+ {
+  "lnum": 98,
+  "name": "Tlapaneco",
+  "n_speakers": 25,
+  "K": 9,
+  "n_chips": 330,
+  "n_tied_chips": 8
+ },
+ {
+  "lnum": 99,
+  "name": "Tucano",
+  "n_speakers": 25,
+  "K": 6,
+  "n_chips": 330,
+  "n_tied_chips": 2
+ },
+ {
+  "lnum": 100,
+  "name": "Vagla",
+  "n_speakers": 25,
+  "K": 6,
+  "n_chips": 330,
+  "n_tied_chips": 6
+ },
+ {
+  "lnum": 101,
+  "name": "Vasavi",
+  "n_speakers": 25,
+  "K": 7,
+  "n_chips": 330,
+  "n_tied_chips": 15
+ },
+ {
+  "lnum": 102,
+  "name": "Waorani",
+  "n_speakers": 25,
+  "K": 5,
+  "n_chips": 330,
+  "n_tied_chips": 9
+ },
+ {
+  "lnum": 103,
+  "name": "Walpiri",
+  "n_speakers": 23,
+  "K": 8,
+  "n_chips": 330,
+  "n_tied_chips": 20
+ },
+ {
+  "lnum": 106,
+  "name": "Yakan",
+  "n_speakers": 25,
+  "K": 12,
+  "n_chips": 330,
+  "n_tied_chips": 6
+ },
+ {
+  "lnum": 107,
+  "name": "Yaminahua",
+  "n_speakers": 25,
+  "K": 5,
+  "n_chips": 330,
+  "n_tied_chips": 10
+ },
+ {
+  "lnum": 108,
+  "name": "Yucuna",
+  "n_speakers": 25,
+  "K": 6,
+  "n_chips": 330,
+  "n_tied_chips": 3
+ },
+ {
+  "lnum": 109,
+  "name": "Yupik",
+  "n_speakers": 25,
+  "K": 6,
+  "n_chips": 330,
+  "n_tied_chips": 5
+ },
+ {
+  "lnum": 110,
+  "name": "Zapoteco",
+  "n_speakers": 25,
+  "K": 8,
+  "n_chips": 330,
+  "n_tied_chips": 7
+ }
+]

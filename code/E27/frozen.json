@@ -1,0 +1,48 @@
+{
+ "source": "B18d13, approved by XC 2026-10-18 09:21:15",
+ "grid": {
+  "words": [
+   "real",
+   "scram"
+  ],
+  "sigma": [
+   0.0,
+   0.1,
+   0.35,
+   0.75
+  ],
+  "seeds": [
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ]
+ },
+ "training": "identical to E20: Pythia-160M rev 50f5173, lr 1e-4, 1500 steps, batch 256, warm-up 100 + cosine, AdamW, clip 1.0, bf16",
+ "readout": "last layer, before the final LayerNorm, last token of the probe 'The {N} is'",
+ "criteria": {
+  "per_assignment": true,
+  "V0_excess_median_sigma_ge_035_max": 0.25,
+  "V1_rand0_sig_max": 2,
+  "V2_pre0_p_min": 0.05,
+  "P1_sigma0_sig_max": 2,
+  "P2_sigma035_075_sig_min": 8,
+  "P3_monotone": "mean(sigma 0) < mean(sigma 0.35) < mean(sigma 0.75)",
+  "n_seeds": 10
+ },
+ "descriptive": [
+  "sigma 0.1",
+  "post-LN readout",
+  "output distribution",
+  "frame-averaged state",
+  "natural comparative",
+  "scrambled sigma 0 negative values",
+  "difference between assignments"
+ ]
+}

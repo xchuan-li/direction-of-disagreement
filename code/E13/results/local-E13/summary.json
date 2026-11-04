@@ -1,0 +1,32 @@
+{
+ "n": 92,
+ "note": "descriptive only; no criteria (B18d6 \u00a75, added after freeze)",
+ "R_median": 0.3013645085823411,
+ "P_median": 0.42395684130312583,
+ "P_loo_median": 0.4240098829402653,
+ "PM_median": 0.420998265264458,
+ "PM_loo_median": 0.4158972364190409,
+ "R_sig": 87,
+ "P_sig": 92,
+ "PM_sig": 92,
+ "R_vs_PM": {
+  "median_diff": -0.12116191042946783,
+  "pos": 9,
+  "wilcoxon_two_sided_p": 5.3268493708984655e-15
+ },
+ "P_loo_vs_PM_loo": {
+  "median_diff": 0.007396007765640034,
+  "pos": 84,
+  "wilcoxon_two_sided_p": 1.0273156286463121e-13
+ },
+ "P_vs_R": {
+  "median_diff": 0.12538819608454957,
+  "pos": 83,
+  "wilcoxon_two_sided_p": 3.0453535442000195e-15
+ },
+ "P_vs_P_loo": {
+  "median_diff": 0.00013174292386311515,
+  "pos": 51,
+  "wilcoxon_two_sided_p": 0.845631875745725
+ }
+}

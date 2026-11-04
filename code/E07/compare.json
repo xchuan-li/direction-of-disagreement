@@ -1,0 +1,734 @@
+{
+ "criteria": {
+  "K1": [
+   {
+    "item": "K=5 σ=0: seeds with p<.05 ≤ 1",
+    "E06": true,
+    "E07": true,
+    "same": true
+   },
+   {
+    "item": "K=5 σ=0.35: seeds with p<.05 ≥ 9",
+    "E06": true,
+    "E07": true,
+    "same": true
+   },
+   {
+    "item": "K=5 σ=0.75: seeds with p<.05 ≥ 9",
+    "E06": true,
+    "E07": true,
+    "same": true
+   },
+   {
+    "item": "K=5: seed means strictly increase with σ",
+    "E06": true,
+    "E07": true,
+    "same": true
+   },
+   {
+    "item": "K=8 σ=0: seeds with p<.05 ≤ 1",
+    "E06": true,
+    "E07": true,
+    "same": true
+   },
+   {
+    "item": "K=8 σ=0.35: seeds with p<.05 ≥ 9",
+    "E06": true,
+    "E07": true,
+    "same": true
+   },
+   {
+    "item": "K=8 σ=0.75: seeds with p<.05 ≥ 9",
+    "E06": true,
+    "E07": true,
+    "same": true
+   },
+   {
+    "item": "K=8: seed means strictly increase with σ",
+    "E06": true,
+    "E07": true,
+    "same": true
+   }
+  ],
+  "K1_all_same": true,
+  "K2": [
+   {
+    "item": "σ=0.5 ρ=0.2: mean |cos(u_adj,u_cmp)| ≥ 0.70",
+    "E06": true,
+    "E07": true,
+    "same": true
+   },
+   {
+    "item": "σ=0.5 ρ=0.2: mean u_adj→cmp ≥ 0.30",
+    "E06": true,
+    "E07": true,
+    "same": true
+   },
+   {
+    "item": "σ=0.5 ρ=0.2: mean u_cmp→adj ≥ 0.30",
+    "E06": true,
+    "E07": true,
+    "same": true
+   },
+   {
+    "item": "σ=0.5 ρ=0.2: mean random direction (adj, cmp) ≤ 0.05",
+    "E06": true,
+    "E07": true,
+    "same": true
+   },
+   {
+    "item": "σ=0.5 ρ=0.2: mean whole-vector swap (adj, cmp) ≥ 0.95",
+    "E06": true,
+    "E07": true,
+    "same": true
+   },
+   {
+    "item": "ρ=0.05: u_adj→adj paired diff (σ0.5−σ0) mean ≥ 0.1 and positive in ≥ 8/10",
+    "E06": true,
+    "E07": true,
+    "same": true
+   },
+   {
+    "item": "ρ=0.05: |cos| paired diff (σ0.5−σ0) mean ≥ 0.15 and positive in ≥ 8/10",
+    "E06": true,
+    "E07": true,
+    "same": true
+   },
+   {
+    "item": "ρ=0.2: u_adj→adj paired diff (σ0.5−σ0) mean ≥ 0.1 and positive in ≥ 8/10",
+    "E06": true,
+    "E07": true,
+    "same": true
+   },
+   {
+    "item": "ρ=0.2: |cos| paired diff (σ0.5−σ0) mean ≥ 0.15 and positive in ≥ 8/10",
+    "E06": true,
+    "E07": true,
+    "same": true
+   }
+  ],
+  "K2_all_same": true
+ },
+ "effects": [
+  {
+   "name": "K1 K5 σ0.0 LM RSA",
+   "E06": 0.0555,
+   "E07": 0.1322,
+   "diff": 0.0767,
+   "within_01": true,
+   "n_sig": [
+    1,
+    1
+   ]
+  },
+  {
+   "name": "K1 K5 σ0.0 text ideal",
+   "E06": 0.0,
+   "E07": 0.0,
+   "diff": 0.0,
+   "within_01": true
+  },
+  {
+   "name": "K1 K5 σ0.1 LM RSA",
+   "E06": 0.4248,
+   "E07": 0.5507,
+   "diff": 0.1259,
+   "within_01": false,
+   "n_sig": [
+    8,
+    10
+   ]
+  },
+  {
+   "name": "K1 K5 σ0.1 text ideal",
+   "E06": 0.274,
+   "E07": 0.2574,
+   "diff": -0.0166,
+   "within_01": true
+  },
+  {
+   "name": "K1 K5 σ0.35 LM RSA",
+   "E06": 0.7435,
+   "E07": 0.8724,
+   "diff": 0.1289,
+   "within_01": false,
+   "n_sig": [
+    10,
+    10
+   ]
+  },
+  {
+   "name": "K1 K5 σ0.35 text ideal",
+   "E06": 0.7379,
+   "E07": 0.7353,
+   "diff": -0.0026,
+   "within_01": true
+  },
+  {
+   "name": "K1 K5 σ0.75 LM RSA",
+   "E06": 0.9335,
+   "E07": 0.9681,
+   "diff": 0.0346,
+   "within_01": true,
+   "n_sig": [
+    10,
+    10
+   ]
+  },
+  {
+   "name": "K1 K5 σ0.75 text ideal",
+   "E06": 0.9149,
+   "E07": 0.9326,
+   "diff": 0.0177,
+   "within_01": true
+  },
+  {
+   "name": "K1 K8 σ0.0 LM RSA",
+   "E06": 0.0564,
+   "E07": -0.0691,
+   "diff": -0.1255,
+   "within_01": false,
+   "n_sig": [
+    1,
+    0
+   ]
+  },
+  {
+   "name": "K1 K8 σ0.0 text ideal",
+   "E06": 0.0,
+   "E07": 0.0,
+   "diff": 0.0,
+   "within_01": true
+  },
+  {
+   "name": "K1 K8 σ0.1 LM RSA",
+   "E06": 0.153,
+   "E07": 0.4971,
+   "diff": 0.3441,
+   "within_01": false,
+   "n_sig": [
+    7,
+    10
+   ]
+  },
+  {
+   "name": "K1 K8 σ0.1 text ideal",
+   "E06": 0.1641,
+   "E07": 0.1561,
+   "diff": -0.008,
+   "within_01": true
+  },
+  {
+   "name": "K1 K8 σ0.35 LM RSA",
+   "E06": 0.5108,
+   "E07": 0.6676,
+   "diff": 0.1568,
+   "within_01": false,
+   "n_sig": [
+    10,
+    10
+   ]
+  },
+  {
+   "name": "K1 K8 σ0.35 text ideal",
+   "E06": 0.567,
+   "E07": 0.5509,
+   "diff": -0.0161,
+   "within_01": true
+  },
+  {
+   "name": "K1 K8 σ0.75 LM RSA",
+   "E06": 0.7608,
+   "E07": 0.8773,
+   "diff": 0.1165,
+   "within_01": false,
+   "n_sig": [
+    10,
+    10
+   ]
+  },
+  {
+   "name": "K1 K8 σ0.75 text ideal",
+   "E06": 0.8188,
+   "E07": 0.8184,
+   "diff": -0.0004,
+   "within_01": true
+  },
+  {
+   "name": "K2 σ0.0 ρ0.05 t_adj_to_adj",
+   "E06": 0.2841,
+   "E07": 0.3429,
+   "diff": 0.0588,
+   "within_01": true
+  },
+  {
+   "name": "K2 σ0.0 ρ0.05 t_adj_to_cmp",
+   "E06": 0.2195,
+   "E07": 0.1801,
+   "diff": -0.0394,
+   "within_01": true
+  },
+  {
+   "name": "K2 σ0.0 ρ0.05 t_cmp_to_adj",
+   "E06": 0.2665,
+   "E07": 0.3225,
+   "diff": 0.056,
+   "within_01": true
+  },
+  {
+   "name": "K2 σ0.0 ρ0.05 t_cmp_to_cmp",
+   "E06": 0.3768,
+   "E07": 0.7839,
+   "diff": 0.4071,
+   "within_01": false
+  },
+  {
+   "name": "K2 σ0.0 ρ0.05 t_random_adj",
+   "E06": 0.004,
+   "E07": 0.0004,
+   "diff": -0.0036,
+   "within_01": true
+  },
+  {
+   "name": "K2 σ0.0 ρ0.05 t_random_cmp",
+   "E06": 0.011,
+   "E07": 0.0075,
+   "diff": -0.0035,
+   "within_01": true
+  },
+  {
+   "name": "K2 σ0.0 ρ0.05 t_whole_adj",
+   "E06": 1.0,
+   "E07": 1.0,
+   "diff": 0.0,
+   "within_01": true
+  },
+  {
+   "name": "K2 σ0.0 ρ0.05 t_whole_cmp",
+   "E06": 1.0,
+   "E07": 1.0,
+   "diff": 0.0,
+   "within_01": true
+  },
+  {
+   "name": "K2 σ0.0 ρ0.05 abs_cos",
+   "E06": 0.5452,
+   "E07": 0.264,
+   "diff": -0.2812,
+   "within_01": false
+  },
+  {
+   "name": "K2 σ0.0 ρ0.2 t_adj_to_adj",
+   "E06": 0.2538,
+   "E07": 0.3087,
+   "diff": 0.0549,
+   "within_01": true
+  },
+  {
+   "name": "K2 σ0.0 ρ0.2 t_adj_to_cmp",
+   "E06": 0.2256,
+   "E07": 0.2283,
+   "diff": 0.0027,
+   "within_01": true
+  },
+  {
+   "name": "K2 σ0.0 ρ0.2 t_cmp_to_adj",
+   "E06": 0.3643,
+   "E07": 0.3875,
+   "diff": 0.0232,
+   "within_01": true
+  },
+  {
+   "name": "K2 σ0.0 ρ0.2 t_cmp_to_cmp",
+   "E06": 0.4812,
+   "E07": 0.7133,
+   "diff": 0.2321,
+   "within_01": false
+  },
+  {
+   "name": "K2 σ0.0 ρ0.2 t_random_adj",
+   "E06": 0.0042,
+   "E07": 0.0004,
+   "diff": -0.0038,
+   "within_01": true
+  },
+  {
+   "name": "K2 σ0.0 ρ0.2 t_random_cmp",
+   "E06": 0.0094,
+   "E07": 0.0067,
+   "diff": -0.0027,
+   "within_01": true
+  },
+  {
+   "name": "K2 σ0.0 ρ0.2 t_whole_adj",
+   "E06": 1.0,
+   "E07": 1.0,
+   "diff": 0.0,
+   "within_01": true
+  },
+  {
+   "name": "K2 σ0.0 ρ0.2 t_whole_cmp",
+   "E06": 1.0,
+   "E07": 1.0,
+   "diff": 0.0,
+   "within_01": true
+  },
+  {
+   "name": "K2 σ0.0 ρ0.2 abs_cos",
+   "E06": 0.5918,
+   "E07": 0.3902,
+   "diff": -0.2016,
+   "within_01": false
+  },
+  {
+   "name": "K2 σ0.5 ρ0.05 t_adj_to_adj",
+   "E06": 0.4755,
+   "E07": 0.5239,
+   "diff": 0.0484,
+   "within_01": true
+  },
+  {
+   "name": "K2 σ0.5 ρ0.05 t_adj_to_cmp",
+   "E06": 0.439,
+   "E07": 0.664,
+   "diff": 0.225,
+   "within_01": false
+  },
+  {
+   "name": "K2 σ0.5 ρ0.05 t_cmp_to_adj",
+   "E06": 0.3646,
+   "E07": 0.399,
+   "diff": 0.0344,
+   "within_01": true
+  },
+  {
+   "name": "K2 σ0.5 ρ0.05 t_cmp_to_cmp",
+   "E06": 0.4215,
+   "E07": 0.7557,
+   "diff": 0.3342,
+   "within_01": false
+  },
+  {
+   "name": "K2 σ0.5 ρ0.05 t_random_adj",
+   "E06": 0.0051,
+   "E07": 0.0041,
+   "diff": -0.001,
+   "within_01": true
+  },
+  {
+   "name": "K2 σ0.5 ρ0.05 t_random_cmp",
+   "E06": 0.0092,
+   "E07": 0.0114,
+   "diff": 0.0022,
+   "within_01": true
+  },
+  {
+   "name": "K2 σ0.5 ρ0.05 t_whole_adj",
+   "E06": 1.0,
+   "E07": 1.0,
+   "diff": 0.0,
+   "within_01": true
+  },
+  {
+   "name": "K2 σ0.5 ρ0.05 t_whole_cmp",
+   "E06": 1.0,
+   "E07": 1.0,
+   "diff": 0.0,
+   "within_01": true
+  },
+  {
+   "name": "K2 σ0.5 ρ0.05 abs_cos",
+   "E06": 0.8267,
+   "E07": 0.8219,
+   "diff": -0.0048,
+   "within_01": true
+  },
+  {
+   "name": "K2 σ0.5 ρ0.2 t_adj_to_adj",
+   "E06": 0.4683,
+   "E07": 0.5413,
+   "diff": 0.073,
+   "within_01": true
+  },
+  {
+   "name": "K2 σ0.5 ρ0.2 t_adj_to_cmp",
+   "E06": 0.468,
+   "E07": 0.5915,
+   "diff": 0.1235,
+   "within_01": false
+  },
+  {
+   "name": "K2 σ0.5 ρ0.2 t_cmp_to_adj",
+   "E06": 0.4296,
+   "E07": 0.4923,
+   "diff": 0.0627,
+   "within_01": true
+  },
+  {
+   "name": "K2 σ0.5 ρ0.2 t_cmp_to_cmp",
+   "E06": 0.4786,
+   "E07": 0.6404,
+   "diff": 0.1618,
+   "within_01": false
+  },
+  {
+   "name": "K2 σ0.5 ρ0.2 t_random_adj",
+   "E06": 0.0054,
+   "E07": 0.0043,
+   "diff": -0.0011,
+   "within_01": true
+  },
+  {
+   "name": "K2 σ0.5 ρ0.2 t_random_cmp",
+   "E06": 0.0083,
+   "E07": 0.0086,
+   "diff": 0.0003,
+   "within_01": true
+  },
+  {
+   "name": "K2 σ0.5 ρ0.2 t_whole_adj",
+   "E06": 1.0,
+   "E07": 1.0,
+   "diff": 0.0,
+   "within_01": true
+  },
+  {
+   "name": "K2 σ0.5 ρ0.2 t_whole_cmp",
+   "E06": 1.0,
+   "E07": 1.0,
+   "diff": 0.0,
+   "within_01": true
+  },
+  {
+   "name": "K2 σ0.5 ρ0.2 abs_cos",
+   "E06": 0.9121,
+   "E07": 0.9391,
+   "diff": 0.027,
+   "within_01": true
+  },
+  {
+   "name": "K2 paired diff ρ0.05 t_adj_to_adj",
+   "E06": 0.1913,
+   "E07": 0.181,
+   "diff": -0.0103,
+   "within_01": true,
+   "n_pos": [
+    9,
+    9
+   ]
+  },
+  {
+   "name": "K2 paired diff ρ0.05 abs_cos",
+   "E06": 0.2816,
+   "E07": 0.5579,
+   "diff": 0.2763,
+   "within_01": false,
+   "n_pos": [
+    8,
+    9
+   ]
+  },
+  {
+   "name": "K2 paired diff ρ0.2 t_adj_to_adj",
+   "E06": 0.2145,
+   "E07": 0.2326,
+   "diff": 0.0181,
+   "within_01": true,
+   "n_pos": [
+    8,
+    10
+   ]
+  },
+  {
+   "name": "K2 paired diff ρ0.2 abs_cos",
+   "E06": 0.3203,
+   "E07": 0.5489,
+   "diff": 0.2286,
+   "within_01": false,
+   "n_pos": [
+    9,
+    10
+   ]
+  }
+ ],
+ "K3": {
+  "C": [
+   {
+    "K": 5,
+    "sigma": 0.0,
+    "E03_jitter": 0.0,
+    "E07_jitter": 0.0,
+    "d_jitter": 0.0,
+    "E03_between": 0.0,
+    "E07_between": 0.0,
+    "d_between": 0.0
+   },
+   {
+    "K": 5,
+    "sigma": 0.05,
+    "E03_jitter": 0.02605633849976119,
+    "E07_jitter": 0.026056338499760745,
+    "d_jitter": -4.440892098500626e-16,
+    "E03_between": 0.025502145620438954,
+    "E07_between": 0.02728996404677959,
+    "d_between": 0.0017878184263406365
+   },
+   {
+    "K": 5,
+    "sigma": 0.1,
+    "E03_jitter": 0.09812024853779877,
+    "E07_jitter": 0.09812024853779855,
+    "d_jitter": -2.220446049250313e-16,
+    "E03_between": 0.0958531393318888,
+    "E07_between": 0.10281690235252353,
+    "d_between": 0.006963763020634728
+   },
+   {
+    "K": 5,
+    "sigma": 0.2,
+    "E03_jitter": 0.38481795985399603,
+    "E07_jitter": 0.38481795985399603,
+    "d_jitter": 0.0,
+    "E03_between": 0.37385859156697865,
+    "E07_between": 0.4056713203569336,
+    "d_between": 0.03181272878995495
+   },
+   {
+    "K": 5,
+    "sigma": 0.35,
+    "E03_jitter": 1.1052861438442636,
+    "E07_jitter": 1.1052861438442627,
+    "d_jitter": -8.881784197001252e-16,
+    "E03_between": 1.0784357842870462,
+    "E07_between": 1.1607405908530175,
+    "d_between": 0.08230480656597128
+   },
+   {
+    "K": 5,
+    "sigma": 0.5,
+    "E03_jitter": 1.9451490647477998,
+    "E07_jitter": 1.9451490647477994,
+    "d_jitter": -4.440892098500626e-16,
+    "E03_between": 1.8608275396548386,
+    "E07_between": 2.0057219069676377,
+    "d_between": 0.14489436731279914
+   },
+   {
+    "K": 5,
+    "sigma": 0.75,
+    "E03_jitter": 3.337204477195507,
+    "E07_jitter": 3.337204477195506,
+    "d_jitter": -8.881784197001252e-16,
+    "E03_between": 3.240170165906437,
+    "E07_between": 3.311285965713593,
+    "d_between": 0.07111579980715588
+   },
+   {
+    "K": 5,
+    "sigma": 1.0,
+    "E03_jitter": 4.722529797391982,
+    "E07_jitter": 4.7225297973919815,
+    "d_jitter": -8.881784197001252e-16,
+    "E03_between": 4.726225868287942,
+    "E07_between": 4.605750230284572,
+    "d_between": -0.12047563800337002
+   },
+   {
+    "K": 8,
+    "sigma": 0.0,
+    "E03_jitter": 0.0,
+    "E07_jitter": 0.0,
+    "d_jitter": 0.0,
+    "E03_between": 0.0,
+    "E07_between": 0.0,
+    "d_between": 0.0
+   },
+   {
+    "K": 8,
+    "sigma": 0.05,
+    "E03_jitter": 0.027093583368622554,
+    "E07_jitter": 0.027093583368622554,
+    "d_jitter": 0.0,
+    "E03_between": 0.026276931942381364,
+    "E07_between": 0.027622632603234765,
+    "d_between": 0.0013457006608534015
+   },
+   {
+    "K": 8,
+    "sigma": 0.1,
+    "E03_jitter": 0.10588620459375275,
+    "E07_jitter": 0.10588620459375275,
+    "d_jitter": 0.0,
+    "E03_between": 0.10086260690645235,
+    "E07_between": 0.10684628871085508,
+    "d_between": 0.0059836818044027296
+   },
+   {
+    "K": 8,
+    "sigma": 0.2,
+    "E03_jitter": 0.41998308698831543,
+    "E07_jitter": 0.419983086988315,
+    "d_jitter": -4.440892098500626e-16,
+    "E03_between": 0.4026708559809057,
+    "E07_between": 0.43130805346443424,
+    "d_between": 0.028637197483528554
+   },
+   {
+    "K": 8,
+    "sigma": 0.35,
+    "E03_jitter": 1.2059243934785542,
+    "E07_jitter": 1.2059243934785542,
+    "d_jitter": 0.0,
+    "E03_between": 1.1578142728206375,
+    "E07_between": 1.2130700172130726,
+    "d_between": 0.05525574439243508
+   },
+   {
+    "K": 8,
+    "sigma": 0.5,
+    "E03_jitter": 2.110023726124473,
+    "E07_jitter": 2.110023726124473,
+    "d_jitter": 0.0,
+    "E03_between": 1.9914862147588757,
+    "E07_between": 2.07365804114565,
+    "d_between": 0.08217182638677434
+   },
+   {
+    "K": 8,
+    "sigma": 0.75,
+    "E03_jitter": 3.61472010316338,
+    "E07_jitter": 3.61472010316338,
+    "d_jitter": 0.0,
+    "E03_between": 3.44694027068255,
+    "E07_between": 3.619249226183449,
+    "d_between": 0.17230895550089897
+   },
+   {
+    "K": 8,
+    "sigma": 1.0,
+    "E03_jitter": 5.111812851161365,
+    "E07_jitter": 5.111812851161364,
+    "d_jitter": -8.881784197001252e-16,
+    "E03_between": 4.908139639566058,
+    "E07_between": 5.0379819204406555,
+    "d_between": 0.12984228087459737
+   }
+  ],
+  "max_abs_d_jitter": 8.881784197001252e-16,
+  "max_abs_d_between": 0.17230895550089897,
+  "slopes": {
+   "E03": "K5 2.000/1.004, K8 1.999/1.002 (checks.txt)",
+   "E07": {
+    "K5": [
+     1.9997174676274347,
+     1.006365398269481
+    ],
+    "K8": [
+     1.9996138968169104,
+     1.003652926420147
+    ]
+   }
+  }
+ },
+ "n_effects_over_01": 16
+}
