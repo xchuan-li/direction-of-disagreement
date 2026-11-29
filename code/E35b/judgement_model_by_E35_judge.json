@@ -1,0 +1,59 @@
+{
+ "kind": "model",
+ "n_lang": 92,
+ "values": {
+  "V1": {
+   "true_direct_err_max_median": 3.40837079555232e-14,
+   "true_circle": 0.23478837775784756,
+   "true_closure": 0.05698036713872466
+  },
+  "V2": {
+   "random_circle": 0.0011093087784085531,
+   "random_closure": 0.9957365407725899,
+   "random_err20": 49.39340136551318,
+   "base20": 46.14368243598709
+  },
+  "V3": {
+   "untrained_circle": -0.009711521713911654,
+   "untrained_err20": 49.425891287241264
+  },
+  "T1": {
+   "circle_med": 0.08439892439518354,
+   "circle_pos": 0.9130434782608695,
+   "circle_p": 3.5161599048284002e-15,
+   "closure_med": 0.12346360616958336,
+   "closure_pos": 0.8369565217391305,
+   "closure_p": 1.2768909453234068e-11
+  },
+  "T2": {
+   "near_med": 0.1407675156088117,
+   "near_pos": 0.9782608695652174,
+   "near_p": 4.802293686354657e-17
+  },
+  "M1": {
+   "below_base": 1.0,
+   "NminusR_med": 8.649159230271845,
+   "NminusR_pos": 0.9891304347826086,
+   "NminusR_p": 4.647240647380306e-17
+  },
+  "M2": {
+   "above_adj": 1.0,
+   "improvement_ratio_median": 0.12653180257894547,
+   "R40": 29.477815763868936,
+   "floor40": 7.9703969548780265
+  }
+ },
+ "pass_": {
+  "V1": true,
+  "V2": true,
+  "V3": true,
+  "T1": true,
+  "T2": true,
+  "M1": true,
+  "M2": true
+ },
+ "claims": {
+  "K5": true,
+  "K6": true
+ }
+}

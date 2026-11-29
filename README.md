@@ -1,18 +1,40 @@
-# The Direction of Disagreement
+# The Direction of Disagreement / What Mary Knows
 
-Code and summary-level results for
+Code and summary-level results for two versions of one project:
+
+> Xiaochuan Li. *What Mary Knows: Separating Conceptual Understanding from Conceptual Relations through Language.*
+> Preprint, November 2026. (Current version.)
 
 > Xiaochuan Li. *The Direction of Disagreement: What Departures from the Majority Term Teach a Text-Only Learner.*
-> Preprint, 2026.
+> Preprint, November 2026. (Earlier version.)
 
-Speakers of one language draw category boundaries in slightly different places, so a chip that most speakers
-call *green* is called *blue* by some. The paper shows that, for a learner who meets only the names, the direction
-of these departures records which categories are neighbors. The experiments train small language models on
-naming sentences only, in an artificial language with a known scale and in 92 languages of the World Color Survey.
+Small language models are trained from scratch on color naming responses from single languages of the World
+Color Survey; they read which words speakers use for each chip but never see the chips. The current version asks
+which relations between colors naming provides and such a learner can acquire (adjacency, including a hue circle,
+but only rough distances) and shows that adjacency comes from which neighboring terms minority
+responses use.
 
 This repository contains the code, the frozen pass criteria, checksums and summary-level results for every
-experiment in the paper. Raw model states and corpora are not included: every corpus is regenerated from its
+experiment in both versions. Raw model states and corpora are not included: every corpus is regenerated from its
 seed, and the naming data are downloaded from their public sources.
+
+## Map from *What Mary Knows* to the code
+
+| Paper | Reference implementation | Independent implementation |
+|---|---|---|
+| Method, measures (color-circle score, loop closure, local ordering, anchor reconstruction); exploration | `E34/e34.py` | - |
+| Results: adjacency, and the redirected (N) and modal (M) corpora at the chip level (frozen criteria) | `E35/e35.py` (direct naming statistics), `E35/lm/` and `E35/analyze_model.py` (learners), `E35/judge.py` | `E35b/` (analysis only; training code shared) |
+| Results: distance beyond adjacency (adjacency-only baseline, frozen criteria) | `E37/e37.py` (exploration: `E36/e36.py`) | `E37b/` |
+| Results: calibration of the adjacency-only comparison (noisy actual colors) | `E38/e38.py` | - |
+| Results: floor of the color-circle score (modal categories only) | `E36/e36b.py` | - |
+| Results: category level, R vs N and M (Figure 3) | `E11/` | `E12/` |
+| Results: concentration-preserving control | `E30/concentration.py` | - |
+| Results: artificial languages (Table 1) | `E06/`, `E01/` | `E07/` |
+| Results: other learners (Appendix C) | `E19/`, `E20/` | `E22/` |
+| Appendix A, formal statement | `E17/theory_check.py`, `E31/noise_check.py` | `E18/` |
+| Figures 1-3 | `figs/paper_figs_1127.py`, `figs/wcs_strip.py` | - |
+
+Files named `*_kat.json` are known-answer tests run on the first five languages before each full run. The map for the earlier version follows below.
 
 ## How the experiments were run
 
@@ -33,7 +55,7 @@ ran, not the translated files here, and job scripts that verify `SHA256SUMS` bef
 `code/E20/submit.sh`) will report a mismatch; skip that check or regenerate the file with `sha256sum`.
 In `code/E12` the departure types are named `shift`, `merge` and `jump`.
 
-## Map from the paper to the code
+## Map from *The Direction of Disagreement* to the code
 
 | Paper | Reference implementation | Independent implementation |
 |---|---|---|

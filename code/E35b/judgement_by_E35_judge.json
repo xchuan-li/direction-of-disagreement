@@ -1,0 +1,54 @@
+{
+ "kind": "text",
+ "n_lang": 92,
+ "values": {
+  "V1": {
+   "true_direct_err_max_median": 3.462661341604404e-14,
+   "true_circle": 0.23478837775784756,
+   "true_closure": 0.05698036713872466
+  },
+  "V2": {
+   "random_circle": 0.0031425488520742525,
+   "random_closure": 1.0002938182775354,
+   "random_err20": 49.41714666233514,
+   "base20": 46.152355944929084
+  },
+  "T1": {
+   "circle_med": 0.08682578721744583,
+   "circle_pos": 0.9456521739130435,
+   "circle_p": 1.6719597153493245e-15,
+   "closure_med": 0.08583598328085792,
+   "closure_pos": 0.9565217391304348,
+   "closure_p": 1.4527949943813602e-16
+  },
+  "T2": {
+   "near_med": 0.07639895147494985,
+   "near_pos": 1.0,
+   "near_p": 4.0748907986624795e-17
+  },
+  "M1": {
+   "below_base": 1.0,
+   "NminusR_med": 8.717411482223167,
+   "NminusR_pos": 0.9891304347826086,
+   "NminusR_p": 4.497126572615302e-17
+  },
+  "M2": {
+   "above_adj": 1.0,
+   "improvement_ratio_median": 0.11440911208350443,
+   "R40": 28.51811108272699,
+   "floor40": 7.938579407484134
+  }
+ },
+ "pass_": {
+  "V1": true,
+  "V2": true,
+  "T1": true,
+  "T2": true,
+  "M1": true,
+  "M2": true
+ },
+ "claims": {
+  "K5": true,
+  "K6": true
+ }
+}

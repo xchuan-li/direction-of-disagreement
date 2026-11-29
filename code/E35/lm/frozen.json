@@ -1,0 +1,192 @@
+{
+ "frozen_at": "2026-11-19 21:30:38",
+ "spec": "B18c3 \u00b7 E35 (2026-11-19)",
+ "languages": [
+  1,
+  2,
+  3,
+  4,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  15,
+  16,
+  17,
+  18,
+  19,
+  21,
+  22,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  33,
+  34,
+  35,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  61,
+  62,
+  63,
+  64,
+  65,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  75,
+  76,
+  79,
+  80,
+  81,
+  82,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  106,
+  107,
+  108,
+  109,
+  110
+ ],
+ "seed_base_text": 35000,
+ "n_draws": 20,
+ "anchor_draws": 50,
+ "ks": [
+  4,
+  6,
+  10,
+  20,
+  40
+ ],
+ "knn": 8,
+ "adjacent_dE_threshold": 6.6,
+ "lm": {
+  "seeds": [
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  "corpora": [
+   "R",
+   "N",
+   "M"
+  ],
+  "steps": 3000,
+  "batch": 256,
+  "lr": 0.003,
+  "layers": 2,
+  "dim": 64,
+  "heads": 4,
+  "lm_seed_base": 350000
+ },
+ "criteria": {
+  "V1": {
+   "true_direct_err_max": 0.5,
+   "true_circle_min": 0.2,
+   "true_closure_max": 0.1
+  },
+  "V2": {
+   "random_circle_absmax": 0.03,
+   "random_closure_range": [
+    0.9,
+    1.1
+   ],
+   "random_err_k20_ge_base": true
+  },
+  "V3": {
+   "untrained_circle_max": 0.05,
+   "untrained_err_k20_ge_base_factor": 0.95
+  },
+  "T1": {
+   "text": {
+    "circle_pos_frac": 0.75,
+    "closure_pos_frac": 0.7
+   },
+   "model": {
+    "circle_pos_frac": 0.65,
+    "closure_pos_frac": 0.6
+   },
+   "median_gt0": true,
+   "wilcoxon_p": 0.01
+  },
+  "T2": {
+   "text": {
+    "near_pos_frac": 0.85
+   },
+   "model": {
+    "near_pos_frac": 0.75
+   },
+   "median_gt0": true,
+   "wilcoxon_p": 0.01
+  },
+  "M1": {
+   "text": {
+    "below_base_frac": 0.85,
+    "NminusR_pos_frac": 0.8
+   },
+   "model": {
+    "below_base_frac": 0.75,
+    "NminusR_pos_frac": 0.7
+   },
+   "k": 20,
+   "wilcoxon_p": 0.01
+  },
+  "M2": {
+   "above_adj_frac_k40": 0.95,
+   "improvement_ratio_median_max": 0.25
+  }
+ },
+ "claims": {
+  "K5": "V1,V2(,V3 for model),T1,T2",
+  "K6": "V1,V2(,V3 for model),M1,M2"
+ }
+}
