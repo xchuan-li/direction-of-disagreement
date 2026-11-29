@@ -19,7 +19,7 @@
  "E27": "Pythia-160M with real English size words in natural frames (Experiment 5; reference)",
  "E30": "concentration-preserving misdirected control on the text ideal (Sec. 5)",
  "E31": "numerical check of Proposition 1 with perceptual noise (Sec. 3.2, Appendix A)",
- "figs": "figures (make_figs.py: 11/04 preprint; paper_figs_1127.py and wcs_strip.py: What Mary Knows)",
+ "figs": "figures (make_figs.py: 11/04 preprint; paper_figs_1127.py, wcs_strip.py and fig_overview_1129.py: What Mary Knows)",
  "E34": "chip-level analyses of the WCS naming statistics: adjacency (hue circle, closure, local ordering) and anchor reconstruction (exploratory)",
  "E35": "confirmatory chip-level analyses with frozen criteria: direct naming statistics (e35.py) and trained learners (lm/, analyze_model.py)",
  "E36": "adjacency-only baseline for anchor reconstruction (e36.py, exploratory) and partition-only floor of the color-circle score (e36b.py)",

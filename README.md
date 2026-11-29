@@ -27,12 +27,12 @@ seed, and the naming data are downloaded from their public sources.
 | Results: distance beyond adjacency (adjacency-only baseline, frozen criteria) | `E37/e37.py` (exploration: `E36/e36.py`) | `E37b/` |
 | Results: calibration of the adjacency-only comparison (noisy actual colors) | `E38/e38.py` | - |
 | Results: floor of the color-circle score (modal categories only) | `E36/e36b.py` | - |
-| Results: category level, R vs N and M (Figure 3) | `E11/` | `E12/` |
+| Results: category level, R vs N and M (Figure 4) | `E11/` | `E12/` |
 | Results: concentration-preserving control | `E30/concentration.py` | - |
 | Results: artificial languages (Table 1) | `E06/`, `E01/` | `E07/` |
-| Results: other learners (Appendix C) | `E19/`, `E20/` | `E22/` |
-| Appendix A, formal statement | `E17/theory_check.py`, `E31/noise_check.py` | `E18/` |
-| Figures 1-3 | `figs/paper_figs_1127.py`, `figs/wcs_strip.py` | - |
+| Results: other learners (Appendix B) | `E19/`, `E20/` | `E22/` |
+| Figure 1 (overview) | `figs/fig_overview_1129.py` | - |
+| Figures 2-4 | `figs/paper_figs_1127.py`, `figs/wcs_strip.py` | - |
 
 Files named `*_kat.json` are known-answer tests run on the first five languages before each full run. The map for the earlier version follows below.
 
